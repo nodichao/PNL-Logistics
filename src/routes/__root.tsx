@@ -10,7 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
-import { Header, Footer, FloatingWhatsApp } from "@/components/pnl/layout";
+import { Header, Footer, FloatingWhatsApp, RevealController } from "@/components/pnl/layout";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -130,6 +130,7 @@ function RootComponent() {
       <main id="main"><Outlet /></main>
       <Footer />
       <FloatingWhatsApp />
+      <RevealController />
     </QueryClientProvider>
   );
 }
