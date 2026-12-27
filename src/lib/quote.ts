@@ -1,0 +1,3 @@
+import { z } from 'zod';
+import { services } from './site';
+export const quoteSchema = z.object({ name: z.string().trim().min(2, 'Indiquez votre nom complet.'), email: z.email('Indiquez une adresse e-mail valide.'), phone: z.string().trim().min(6, 'Indiquez votre numéro de téléphone.'), service: z.string().refine(v => services.some(s => s.id === v), 'Choisissez une prestation.'), origin: z.string().trim().min(2, 'Indiquez le lieu de départ.'), destination: z.string().trim().min(2, 'Indiquez la destination.'), goods: z.string().trim().min(2, 'Précisez la nature de la marchandise.'), consent: z.boolean().refine(v => v, 'Votre consentement est nécessaire.') });

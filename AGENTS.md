@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file routes with shared PNL layout and reusable presentation in src/components/pnl; keeps the five institutional pages consistent.
+- Keep company contact data, service categories and network listings centralized in src/lib/site.ts; prevents inconsistent updates.
+- Keep the quote form disconnected until a real transmission service is configured, as requested in the brief; never simulate delivery.

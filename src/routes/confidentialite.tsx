@@ -1,0 +1,5 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { PageBanner } from '@/components/pnl/layout';
+import { pageHead } from '@/lib/site';
+export const Route = createFileRoute('/confidentialite')({ head: () => pageHead('Confidentialité', 'Informations sur le formulaire de demande de devis PNL, à valider avant activation du service de transmission.'), component: PrivacyPage });
+function PrivacyPage() { return <><PageBanner eyebrow="Confidentialité" title="Vos données personnelles" text="Informations provisoires à valider avant l’activation du formulaire et la publication du site."/><div className="container legal-copy section"><h2>Formulaire de devis</h2><p>Le formulaire permet de préparer les informations nécessaires à l’étude d’un besoin de transport. Le service de transmission n’est pas encore configuré : aucune demande n’est actuellement envoyée ni enregistrée.</p><h2>Avant l’activation</h2><p>PNL devra préciser le responsable du traitement, les destinataires, la durée de conservation, les modalités d’exercice des droits et un contact officiel. Le traitement devra correspondre au service effectivement connecté.</p></div></>; }
