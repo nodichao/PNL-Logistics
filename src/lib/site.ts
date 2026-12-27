@@ -4,7 +4,7 @@ import team from '@/assets/team.asset.json';
 import port from '@/assets/port.asset.json';
 import warehouse from '@/assets/warehouse.asset.json';
 
-export const company = { name: 'Pro Neptune Logistics', location: 'Marist, Dakar, Sénégal', phone: '', whatsapp: '', whatsappDisplay: '+221 XX XXX XX XX', email: '', quoteEndpoint: '' };
+export const company = { name: 'Pro Neptune Logistics', location: 'Marist, Dakar, Sénégal', phone: '', whatsapp: '221774398521', whatsappDisplay: '+221 77 439 85 21', email: '', quoteEndpoint: '' };
 export const photos = { truck: truck.url, team: team.url, port: port.url, warehouse: warehouse.url };
 export const navigation = [ { title: 'Accueil', to: '/' }, { title: 'Services', to: '/services' }, { title: 'Notre réseau', to: '/reseau' }, { title: 'À propos', to: '/a-propos' }, { title: 'Contact', to: '/contact' } ] as const;
 export const services = [
