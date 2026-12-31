@@ -549,7 +549,7 @@ body { letter-spacing: -.01em; }
 .footer-bottom { position: relative; display: flex; justify-content: space-between; align-items: center; }
 .footer-legal-links { display: flex; gap: 23px; }
 .footer-credit { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 0; color: color-mix(in oklch, var(--primary-foreground) 65%, transparent); font-size: 9px; white-space: nowrap; }
-.footer-credit img { width: 108px; height: 26px; margin-left: -14px; object-fit: cover; object-position: center; }
+.footer-credit img { width: 54px; height: 13px; margin-left: -7px; object-fit: cover; object-position: center; }
 .whatsapp-floating { width: 56px; height: 56px; padding: 0; justify-content: center; border-radius: 50%; }
 .whatsapp-floating .whatsapp-icon { width: 56px; height: 56px; color: #fff; background: transparent; }
 .whatsapp-floating .whatsapp-icon svg { width: 26px; height: 26px; }
